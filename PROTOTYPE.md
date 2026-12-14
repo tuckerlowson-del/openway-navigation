@@ -16,7 +16,7 @@ OpenWay is an original mobile-first web prototype inspired by common navigation 
 - Internet and externally hosted Leaflet resources are required. No uptime is guaranteed.
 
 ## Running
-Serve index.html over HTTPS or localhost with internet access, and grant location permission when requested. The repository is private by default and GitHub source view is not a running app.
+Serve index.html over HTTPS or localhost with internet access, and grant location permission when requested. This repository is public; the GitHub source view is not a running app.
 
 ## Next work
 Choose a sustainable tile, search and routing provider. Add automated tests, real-device validation, accessible design, Android packaging and signing, safe navigation state, voice prompts and correct rerouting before considering an APK for road use.

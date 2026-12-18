@@ -1,7 +1,7 @@
 name: Android debug build
 on:
   push:
-    branches: ["android/starter"]
+    branches: ["android/starter", "feature/search-nearest"]
   workflow_dispatch:
 permissions:
   contents: read
